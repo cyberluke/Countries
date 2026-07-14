@@ -1,0 +1,22 @@
+[
+  {
+    "cca3": "CZE",
+    "borders": ["AUT", "ITA"],
+    "name": {"common": "Czechia"},
+    "unrelated": 123
+  },
+  {
+    "cca3": "AUT",
+    "borders": ["CZE", "ITA"],
+    "foo": "bar"
+  },
+  {
+    "cca3": "ITA",
+    "borders": ["AUT"]
+  },
+  {
+    "cca3": "ISL",
+    "borders": null,
+    "nested": {"ignored": true}
+  }
+]
