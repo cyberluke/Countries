@@ -1,10 +1,46 @@
-### IntelliJ IDEA ###
+# ============================================================
+# Java / Maven
+# ============================================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+hs_err_pid*
+replay_pid*
+
+# ============================================================
+# Spring Boot
+# ============================================================
+spring-shell.log
+*.log
+logs/
+
+# ============================================================
+# IntelliJ IDEA
+# ============================================================
+.idea/*
+!.idea/runConfigurations/
+*.iws
+*.iml
+*.ipr
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
-.kotlin
+.kotlin/
 
-### Eclipse ###
+# ============================================================
+# Eclipse
+# ============================================================
 .apt_generated
 .classpath
 .factorypath
@@ -16,15 +52,35 @@ bin/
 !**/src/main/**/bin/
 !**/src/test/**/bin/
 
-### NetBeans ###
+# ============================================================
+# NetBeans
+# ============================================================
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
 
-### VS Code ###
+# ============================================================
+# VS Code
+# ============================================================
 .vscode/
 
-### Mac OS ###
+# ============================================================
+# OS
+# ============================================================
 .DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================================================
+# Environment / Secrets
+# ============================================================
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-secret.properties
+application-secret.yml
